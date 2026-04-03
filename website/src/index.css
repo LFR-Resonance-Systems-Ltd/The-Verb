@@ -1,0 +1,52 @@
+/* The Verb — Global Styles */
+
+:root {
+  --bg: #0a0a0f;
+  --bg-surface: #111118;
+  --fg: #e8e4dc;
+  --fg-muted: #8a867e;
+  --accent: #c4b08a;
+  --accent-dim: rgba(196, 176, 138, 0.15);
+  --border: rgba(196, 176, 138, 0.12);
+  --font-serif: 'EB Garamond', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-serif);
+  font-size: 18px;
+  line-height: 1.75;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+a:hover {
+  opacity: 0.75;
+}
+
+canvas {
+  display: block;
+}
+
+::selection {
+  background: var(--accent-dim);
+  color: var(--fg);
+}
