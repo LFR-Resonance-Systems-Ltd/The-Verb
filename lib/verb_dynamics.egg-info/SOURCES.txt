@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+tests/test_verb_dynamics.py
+verb_dynamics/__init__.py
+verb_dynamics/attractors.py
+verb_dynamics/flow_field.py
+verb_dynamics/nesting.py
+verb_dynamics/resonance.py
+verb_dynamics/rhythm.py
+verb_dynamics.egg-info/PKG-INFO
+verb_dynamics.egg-info/SOURCES.txt
+verb_dynamics.egg-info/dependency_links.txt
+verb_dynamics.egg-info/requires.txt
+verb_dynamics.egg-info/top_level.txt

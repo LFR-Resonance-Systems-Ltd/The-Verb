@@ -1,0 +1,264 @@
+/* Shared page styles */
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin: 0 -1.5rem;
+}
+.hero-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0.7;
+}
+.hero-text {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 2rem;
+}
+.h1-en {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--fg);
+  line-height: 1.1;
+}
+.h1-zh {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  font-weight: 400;
+  color: var(--fg-muted);
+  letter-spacing: 0.15em;
+  margin-top: 0.25rem;
+}
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  margin-top: 1rem;
+  font-style: italic;
+}
+.subtitle-zh {
+  font-size: 0.9rem;
+  color: var(--fg-muted);
+  letter-spacing: 0.12em;
+  margin-top: 0.25rem;
+}
+.tagline {
+  max-width: 520px;
+  margin: 1.5rem auto 0;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: rgba(232, 228, 220, 0.75);
+}
+.tagline-zh {
+  font-size: 0.9rem;
+  color: var(--fg-muted);
+  margin-top: 0.5rem;
+  max-width: 480px;
+  line-height: 2;
+}
+
+/* Sections */
+.section {
+  margin-top: 4rem;
+  padding-top: 4rem;
+  border-top: 1px solid var(--border);
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 400;
+  margin-bottom: 2rem;
+  color: var(--fg);
+}
+.section-title .zh {
+  font-size: 1.2rem;
+  color: var(--fg-muted);
+  margin-left: 0.75rem;
+}
+
+/* Concepts grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.concept-card {
+  display: block;
+  padding: 1.5rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.2s, background 0.2s;
+  color: var(--fg);
+}
+.concept-card:hover {
+  border-color: rgba(196, 176, 138, 0.35);
+  background: rgba(196, 176, 138, 0.06);
+}
+.concept-en {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--accent);
+}
+.concept-zh {
+  font-size: 1rem;
+  color: var(--fg-muted);
+  letter-spacing: 0.1em;
+  margin-top: 0.2rem;
+}
+.concept-quote {
+  font-size: 0.9rem;
+  color: var(--fg-muted);
+  font-style: italic;
+  margin-top: 0.75rem;
+  line-height: 1.6;
+}
+
+/* Premises */
+.premise-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.premise-item {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+.premise-num {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--accent);
+  opacity: 0.6;
+  letter-spacing: 0.1em;
+  min-width: 2rem;
+  padding-top: 0.35rem;
+}
+.premise-en {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--fg);
+  line-height: 1.6;
+}
+.premise-zh {
+  font-size: 0.9rem;
+  color: var(--fg-muted);
+  margin-top: 0.25rem;
+  letter-spacing: 0.08em;
+  line-height: 1.8;
+}
+
+/* Concept pages */
+.concept-page {
+  padding-top: 2rem;
+}
+.concept-header {
+  padding: 3rem 0 2rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 2rem;
+}
+.concept-header h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 400;
+  color: var(--fg);
+}
+.concept-header .zh-title {
+  font-size: clamp(1.2rem, 2.5vw, 2rem);
+  color: var(--fg-muted);
+  letter-spacing: 0.12em;
+  margin-top: 0.5rem;
+}
+.concept-header .lead {
+  max-width: 600px;
+  margin-top: 1.25rem;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: rgba(232, 228, 220, 0.75);
+  font-style: italic;
+}
+
+.visualization-section {
+  margin: 2.5rem 0;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.viz-label {
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+.text-content {
+  max-width: 720px;
+}
+.text-content h2 {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--fg);
+  margin: 2rem 0 1rem;
+}
+.text-content p {
+  margin-bottom: 1.25rem;
+  line-height: 1.85;
+  color: rgba(232, 228, 220, 0.85);
+}
+.text-content blockquote {
+  border-left: 2px solid var(--accent);
+  padding-left: 1.5rem;
+  margin: 1.5rem 0;
+  color: var(--fg-muted);
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.attractor-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.attractor-tab {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--fg-muted);
+  padding: 0.4rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: var(--font-serif);
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+.attractor-tab.active,
+.attractor-tab:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-dim);
+}
