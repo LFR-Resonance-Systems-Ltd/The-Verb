@@ -149,7 +149,7 @@ extend oneself.
 Dark energy is the direct expression of this verb-nature itself.
 Not an energy, but the potential of movement. In classical pictures, energy is a property of a
 system. But in the verb-universe, dark energy may not be energy stored anywhere at all. It may
-be the fundamental, eternal tension intrinsic to the verb universingr itself — the imperative to
+be the fundamental, eternal tension intrinsic to the verb-universe itself — the imperative to
 move, to unfold, to prevent collapsing back into absolute uniformity.
 The generative rate of space itself. Space is not a container. It is the relational field within
 which flow can unfold. What dark energy measures may be the rate at which this relational field
